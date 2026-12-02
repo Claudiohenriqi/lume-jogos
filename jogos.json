@@ -1,13 +1,11 @@
 {
-  "updatedAt": "2026-12-01T17:05:19-03:00",
+  "updatedAt": "2026-12-02T08:10:00-03:00",
   "games": [
-    {"league": "Champions League Feminina", "home": "Vasas Budapest", "away": "Vero Volley Milano", "start": "2026-12-01T14:30:00-03:00", "channel": "EuroVolleyTV", "platform": "tv"},
-    {"league": "Champions League Feminina", "home": "Mulhouse", "away": "VakıfBank", "start": "2026-12-01T15:00:00-03:00", "channel": "EuroVolleyTV", "platform": "tv"},
-    {"league": "Superliga Masculina", "home": "Sada Cruzeiro", "away": "Sesi Bauru", "start": "2026-12-01T21:00:00-03:00", "channel": "SporTV 2", "platform": "tv"},
     {"league": "Champions League Feminina", "home": "Dresdner SC", "away": "Prosecco Conegliano", "start": "2026-12-02T15:00:00-03:00", "channel": "XSports e YouTube XSports", "platform": "tv"},
     {"league": "SuperLega", "home": "Cisterna", "away": "Lube Civitanova", "start": "2026-12-02T16:30:00-03:00", "channel": "Rai Sport", "platform": "tv"},
     {"league": "Champions League Feminina", "home": "Novara", "away": "Rzeszów", "start": "2026-12-02T16:30:00-03:00", "channel": "YouTube European Volleyball", "platform": "youtube"},
     {"league": "SuperLega", "home": "Trentino", "away": "Padova", "start": "2026-12-02T16:30:00-03:00", "channel": "VBTV", "platform": "tv"},
-    {"league": "Superliga Masculina", "home": "Praia Clube", "away": "Minas", "start": "2026-12-02T18:30:00-03:00", "channel": "SporTV 2", "platform": "tv"}
+    {"league": "Superliga Masculina", "home": "Praia Clube", "away": "Itambé Minas", "start": "2026-12-02T18:30:00-03:00", "channel": "SporTV 2", "platform": "tv"},
+    {"league": "Superliga Feminina", "home": "Sesc Flamengo", "away": "Pinheiros", "start": "2026-12-03T18:30:00-03:00", "channel": "SporTV 2", "platform": "tv"}
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T08:10:00-03:00",
+  "updatedAt": "2026-12-04T17:10:00-03:00",
   "games": [
-    {"league": "Superliga Feminina", "home": "Sesi Bauru", "away": "Praia Clube", "start": "2026-12-04T18:30:00-03:00", "channel": "ge tv e Globoplay", "platform": "youtube"},
-    {"league": "Superliga Feminina", "home": "Osasco", "away": "Gerdau Minas", "start": "2026-12-04T21:00:00-03:00", "channel": "SporTV 2", "platform": "tv"}
+    {"league": "Superliga Feminina", "home": "Sesi Bauru", "away": "Praia Clube", "start": "2026-12-04T18:30:00-03:00", "channel": "Globoplay", "platform": "tv"},
+    {"league": "Superliga Feminina", "home": "Osasco", "away": "Gerdau Minas", "start": "2026-12-04T21:00:00-03:00", "channel": "SporTV 2 e Globoplay", "platform": "tv"}
   ]
 }

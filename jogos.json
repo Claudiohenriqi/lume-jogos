@@ -1,10 +1,54 @@
 {
-  "updatedAt": "2026-12-05T08:15:00-03:00",
-  "games": [
-    {"league": "SuperLega", "home": "Lube Civitanova", "away": "Trentino", "start": "2026-12-06T11:00:00-03:00", "channel": "Rai 2 e VBTV", "platform": "tv"},
-    {"league": "Serie A1 Femminile", "home": "Scandicci", "away": "Prosecco Conegliano", "start": "2026-12-06T12:00:00-03:00", "channel": "DAZN", "platform": "tv"},
-    {"league": "SuperLega", "home": "Perugia", "away": "Verona", "start": "2026-12-06T13:00:00-03:00", "channel": "DAZN e VBTV", "platform": "tv"},
-    {"league": "Serie A1 Femminile", "home": "Vero Volley Milano", "away": "Chieri", "start": "2026-12-06T14:00:00-03:00", "channel": "YouTube Lega Volley Femminile e DAZN", "platform": "youtube", "youtube": "https://www.youtube.com/watch?v=1u4n4Ej-XKs"},
-    {"league": "Superliga Masculina", "home": "Sesi Bauru", "away": "Goiás", "start": "2026-12-06T16:00:00-03:00", "channel": "SporTV 2", "platform": "tv"}
-  ]
+ "updatedAt": "2026-12-05T17:10:00-03:00",
+ "games": [
+  {
+   "league": "Serie A1 Femminile",
+   "home": "Il Bisonte Firenze",
+   "away": "Novara",
+   "start": "2026-12-05T13:00:00-03:00",
+   "channel": "YouTube Lega Volley Femminile e DAZN",
+   "platform": "youtube"
+  },
+  {
+   "league": "SuperLega",
+   "home": "Lube Civitanova",
+   "away": "Trentino",
+   "start": "2026-12-06T11:00:00-03:00",
+   "channel": "Rai 2 e VBTV",
+   "platform": "tv"
+  },
+  {
+   "league": "Serie A1 Femminile",
+   "home": "Scandicci",
+   "away": "Prosecco Conegliano",
+   "start": "2026-12-06T12:00:00-03:00",
+   "channel": "DAZN",
+   "platform": "tv"
+  },
+  {
+   "league": "SuperLega",
+   "home": "Perugia",
+   "away": "Verona",
+   "start": "2026-12-06T13:00:00-03:00",
+   "channel": "DAZN e VBTV",
+   "platform": "tv"
+  },
+  {
+   "league": "Serie A1 Femminile",
+   "home": "Vero Volley Milano",
+   "away": "Chieri",
+   "start": "2026-12-06T14:00:00-03:00",
+   "channel": "YouTube Lega Volley Femminile e DAZN",
+   "platform": "youtube",
+   "youtube": "https://www.youtube.com/watch?v=1u4n4Ej-XKs"
+  },
+  {
+   "league": "Superliga Masculina",
+   "home": "Sesi Bauru",
+   "away": "Goiás",
+   "start": "2026-12-06T16:00:00-03:00",
+   "channel": "SporTV 2",
+   "platform": "tv"
+  }
+ ]
 }

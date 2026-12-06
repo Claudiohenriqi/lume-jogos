@@ -1,14 +1,6 @@
 {
- "updatedAt": "2026-12-05T17:10:00-03:00",
+ "updatedAt": "2026-12-06T08:15:00-03:00",
  "games": [
-  {
-   "league": "Serie A1 Femminile",
-   "home": "Il Bisonte Firenze",
-   "away": "Novara",
-   "start": "2026-12-05T13:00:00-03:00",
-   "channel": "YouTube Lega Volley Femminile e DAZN",
-   "platform": "youtube"
-  },
   {
    "league": "SuperLega",
    "home": "Lube Civitanova",
@@ -47,6 +39,14 @@
    "home": "Sesi Bauru",
    "away": "Goiás",
    "start": "2026-12-06T16:00:00-03:00",
+   "channel": "SporTV 2",
+   "platform": "tv"
+  },
+  {
+   "league": "Superliga Masculina",
+   "home": "Sada Cruzeiro",
+   "away": "Praia Clube",
+   "start": "2026-12-07T18:30:00-03:00",
    "channel": "SporTV 2",
    "platform": "tv"
   }

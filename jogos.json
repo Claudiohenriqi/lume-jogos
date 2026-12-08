@@ -1,14 +1,6 @@
 {
- "updatedAt": "2026-12-07T17:10:00-03:00",
+ "updatedAt": "2026-12-08T08:15:00-03:00",
  "games": [
-  {
-   "league": "Superliga Masculina",
-   "home": "Sada Cruzeiro",
-   "away": "Praia Clube",
-   "start": "2026-12-07T18:30:00-03:00",
-   "channel": "SporTV 2 e ge tv (YouTube)",
-   "platform": "tv"
-  },
   {
    "league": "Mundial de Clubes Feminino",
    "home": "Eczacıbaşı",
@@ -47,6 +39,30 @@
    "away": "Sesc Flamengo",
    "start": "2026-12-08T21:00:00-03:00",
    "channel": "SporTV 2",
+   "platform": "tv"
+  },
+  {
+   "league": "Mundial de Clubes Feminino",
+   "home": "VakıfBank",
+   "away": "Al Ahly",
+   "start": "2026-12-09T10:00:00-03:00",
+   "channel": "SporTV 2",
+   "platform": "tv"
+  },
+  {
+   "league": "Mundial de Clubes Feminino",
+   "home": "Sesi Bauru",
+   "away": "Zhetysu",
+   "start": "2026-12-09T17:00:00-03:00",
+   "channel": "SporTV 2 e ge tv (YouTube)",
+   "platform": "tv"
+  },
+  {
+   "league": "Mundial de Clubes Feminino",
+   "home": "Osasco",
+   "away": "Eczacıbaşı",
+   "start": "2026-12-09T20:30:00-03:00",
+   "channel": "SporTV 2 e ge tv (YouTube)",
    "platform": "tv"
   }
  ]

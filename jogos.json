@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T08:15:00-03:00",
+ "updatedAt": "2026-12-08T17:05:12-03:00",
  "games": [
   {
    "league": "Mundial de Clubes Feminino",
@@ -47,6 +47,22 @@
    "away": "Al Ahly",
    "start": "2026-12-09T10:00:00-03:00",
    "channel": "SporTV 2",
+   "platform": "tv"
+  },
+  {
+   "league": "Serie A1 Feminina",
+   "home": "Millenium Brescia",
+   "away": "Prosecco Conegliano",
+   "start": "2026-12-09T16:30:00-03:00",
+   "channel": "Rai Sport e DAZN",
+   "platform": "tv"
+  },
+  {
+   "league": "Serie A1 Feminina",
+   "home": "Cbf Balducci Hr Macerata",
+   "away": "Novara",
+   "start": "2026-12-09T16:30:00-03:00",
+   "channel": "Rai Sport e DAZN",
    "platform": "tv"
   },
   {

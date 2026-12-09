@@ -1,46 +1,6 @@
 {
- "updatedAt": "2026-12-08T17:05:12-03:00",
+ "updatedAt": "2026-12-09T08:15:00-03:00",
  "games": [
-  {
-   "league": "Mundial de Clubes Feminino",
-   "home": "Eczacıbaşı",
-   "away": "NEC Red Rockets Kawasaki",
-   "start": "2026-12-08T10:00:00-03:00",
-   "channel": "SporTV 2 e ge tv (YouTube)",
-   "platform": "tv"
-  },
-  {
-   "league": "Mundial de Clubes Feminino",
-   "home": "VakıfBank",
-   "away": "Zhetysu",
-   "start": "2026-12-08T13:30:00-03:00",
-   "channel": "SporTV 2 e ge tv (YouTube)",
-   "platform": "tv"
-  },
-  {
-   "league": "Mundial de Clubes Feminino",
-   "home": "Sesi Bauru",
-   "away": "Al Ahly",
-   "start": "2026-12-08T17:00:00-03:00",
-   "channel": "SporTV 2 e ge tv (YouTube)",
-   "platform": "tv"
-  },
-  {
-   "league": "Mundial de Clubes Feminino",
-   "home": "Osasco",
-   "away": "Alianza Lima",
-   "start": "2026-12-08T20:30:00-03:00",
-   "channel": "SporTV 2 e ge tv (YouTube)",
-   "platform": "tv"
-  },
-  {
-   "league": "Superliga Feminina",
-   "home": "Gerdau Minas",
-   "away": "Sesc Flamengo",
-   "start": "2026-12-08T21:00:00-03:00",
-   "channel": "SporTV 2",
-   "platform": "tv"
-  },
   {
    "league": "Mundial de Clubes Feminino",
    "home": "VakıfBank",
@@ -51,10 +11,26 @@
   },
   {
    "league": "Serie A1 Feminina",
+   "home": "Scandicci",
+   "away": "Talmassons",
+   "start": "2026-12-09T15:30:00-03:00",
+   "channel": "DAZN",
+   "platform": "tv"
+  },
+  {
+   "league": "Serie A1 Feminina",
    "home": "Millenium Brescia",
    "away": "Prosecco Conegliano",
+   "start": "2026-12-09T16:00:00-03:00",
+   "channel": "DAZN e YouTube Lega Volley Femminile",
+   "platform": "tv"
+  },
+  {
+   "league": "Serie A1 Feminina",
+   "home": "Vallefoglia",
+   "away": "Vero Volley Milano",
    "start": "2026-12-09T16:30:00-03:00",
-   "channel": "Rai Sport e DAZN",
+   "channel": "DAZN",
    "platform": "tv"
   },
   {
@@ -70,16 +46,40 @@
    "home": "Sesi Bauru",
    "away": "Zhetysu",
    "start": "2026-12-09T17:00:00-03:00",
-   "channel": "SporTV 2 e ge tv (YouTube)",
-   "platform": "tv"
+   "channel": "ge tv (YouTube)",
+   "platform": "youtube"
   },
   {
    "league": "Mundial de Clubes Feminino",
    "home": "Osasco",
    "away": "Eczacıbaşı",
    "start": "2026-12-09T20:30:00-03:00",
+   "channel": "ge tv (YouTube)",
+   "platform": "youtube"
+  },
+  {
+   "league": "Mundial de Clubes Feminino",
+   "home": "Eczacıbaşı",
+   "away": "Alianza Lima",
+   "start": "2026-12-10T13:30:00-03:00",
+   "channel": "SporTV 2",
+   "platform": "tv"
+  },
+  {
+   "league": "Mundial de Clubes Feminino",
+   "home": "VakıfBank",
+   "away": "Sesi Bauru",
+   "start": "2026-12-10T17:00:00-03:00",
    "channel": "SporTV 2 e ge tv (YouTube)",
    "platform": "tv"
+  },
+  {
+   "league": "Mundial de Clubes Feminino",
+   "home": "Osasco",
+   "away": "NEC Red Rockets Kawasaki",
+   "start": "2026-12-10T20:30:00-03:00",
+   "channel": "ge tv (YouTube)",
+   "platform": "youtube"
   }
  ]
 }

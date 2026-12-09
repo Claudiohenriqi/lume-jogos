@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T08:15:00-03:00",
+ "updatedAt": "2026-12-09T17:10:00-03:00",
  "games": [
   {
    "league": "Mundial de Clubes Feminino",
@@ -71,6 +71,14 @@
    "away": "Sesi Bauru",
    "start": "2026-12-10T17:00:00-03:00",
    "channel": "SporTV 2 e ge tv (YouTube)",
+   "platform": "tv"
+  },
+  {
+   "league": "Superliga Masculina",
+   "home": "Sada Cruzeiro",
+   "away": "Goiás",
+   "start": "2026-12-10T19:30:00-03:00",
+   "channel": "SporTV 2",
    "platform": "tv"
   },
   {

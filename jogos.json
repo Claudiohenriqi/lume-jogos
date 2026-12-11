@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T08:10:00-03:00",
+ "updatedAt": "2026-12-11T17:05:15-03:00",
  "games": [
   {
    "league": "Superliga Masculina",
@@ -31,6 +31,14 @@
    "away": "Osasco",
    "start": "2026-12-12T20:00:00-03:00",
    "channel": "SporTV 2 e ge tv (YouTube)",
+   "platform": "tv"
+  },
+  {
+   "league": "Superliga Feminina",
+   "home": "Pinheiros",
+   "away": "Gerdau Minas",
+   "start": "2026-12-12T21:00:00-03:00",
+   "channel": "SporTV",
    "platform": "tv"
   }
  ]

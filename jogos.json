@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T08:06:00-03:00",
+ "updatedAt": "2026-12-12T17:10:00-03:00",
  "games": [
   {
    "league": "Mundial de Clubes Feminino",
@@ -24,6 +24,22 @@
    "start": "2026-12-12T21:00:00-03:00",
    "channel": "SporTV",
    "platform": "tv"
+  },
+  {
+   "league": "Serie A1 Feminina",
+   "home": "Chieri",
+   "away": "Scandicci",
+   "start": "2026-12-12T16:45:00-03:00",
+   "channel": "Rai Sport",
+   "platform": "tv"
+  },
+  {
+   "league": "Serie A1 Feminina",
+   "home": "Novara",
+   "away": "Busto Arsizio",
+   "start": "2026-12-13T13:00:00-03:00",
+   "channel": "YouTube Lega Volley Femminile e DAZN",
+   "platform": "youtube"
   }
  ]
 }

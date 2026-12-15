@@ -1,11 +1,19 @@
 {
- "updatedAt": "2026-12-14T08:05:15-03:00",
+ "updatedAt": "2026-12-15T08:05:07-03:00",
  "games": [
   {
+   "league": "Mundial de Clubes Masculino",
+   "home": "Perugia",
+   "away": "Sada Cruzeiro",
+   "start": "2026-12-15T16:30:00-03:00",
+   "channel": "SporTV 2",
+   "platform": "tv"
+  },
+  {
    "league": "Superliga Feminina",
-   "home": "Sesc Flamengo",
-   "away": "Praia Clube",
-   "start": "2026-12-14T21:00:00-03:00",
+   "home": "Osasco",
+   "away": "Brusque",
+   "start": "2026-12-16T21:00:00-03:00",
    "channel": "SporTV 2",
    "platform": "tv"
   }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:05:07-03:00",
+ "updatedAt": "2026-12-15T17:10:00-03:00",
  "games": [
   {
    "league": "Mundial de Clubes Masculino",
@@ -8,6 +8,14 @@
    "start": "2026-12-15T16:30:00-03:00",
    "channel": "SporTV 2",
    "platform": "tv"
+  },
+  {
+   "league": "Mundial de Clubes Masculino",
+   "home": "Sada Cruzeiro",
+   "away": "Jakarta Bhayangkara Presisi",
+   "start": "2026-12-16T13:00:00-03:00",
+   "channel": "ge tv (YouTube)",
+   "platform": "youtube"
   },
   {
    "league": "Superliga Feminina",

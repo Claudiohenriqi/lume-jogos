@@ -1,14 +1,6 @@
 {
- "updatedAt": "2026-12-15T17:10:00-03:00",
+ "updatedAt": "2026-12-16T08:10:00-03:00",
  "games": [
-  {
-   "league": "Mundial de Clubes Masculino",
-   "home": "Perugia",
-   "away": "Sada Cruzeiro",
-   "start": "2026-12-15T16:30:00-03:00",
-   "channel": "SporTV 2",
-   "platform": "tv"
-  },
   {
    "league": "Mundial de Clubes Masculino",
    "home": "Sada Cruzeiro",
@@ -18,10 +10,26 @@
    "platform": "youtube"
   },
   {
+   "league": "Mundial de Clubes Masculino",
+   "home": "Perugia",
+   "away": "Al Ahly",
+   "start": "2026-12-16T16:30:00-03:00",
+   "channel": "VBTV (Volleyball World)",
+   "platform": "tv"
+  },
+  {
    "league": "Superliga Feminina",
    "home": "Osasco",
    "away": "Brusque",
    "start": "2026-12-16T21:00:00-03:00",
+   "channel": "SporTV 2",
+   "platform": "tv"
+  },
+  {
+   "league": "Mundial de Clubes Masculino",
+   "home": "Al Ahly",
+   "away": "Sada Cruzeiro",
+   "start": "2026-12-17T13:00:00-03:00",
    "channel": "SporTV 2",
    "platform": "tv"
   }

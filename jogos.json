@@ -1,13 +1,14 @@
 {
- "updatedAt": "2026-12-16T08:10:00-03:00",
+ "updatedAt": "2026-12-16T17:10:00-03:00",
  "games": [
   {
    "league": "Mundial de Clubes Masculino",
-   "home": "Sada Cruzeiro",
-   "away": "Jakarta Bhayangkara Presisi",
+   "home": "Jakarta Bhayangkara Presisi",
+   "away": "Sada Cruzeiro",
    "start": "2026-12-16T13:00:00-03:00",
    "channel": "ge tv (YouTube)",
-   "platform": "youtube"
+   "platform": "youtube",
+   "youtube": "https://www.youtube.com/watch?v=mUYcbJTlNvI"
   },
   {
    "league": "Mundial de Clubes Masculino",
@@ -30,6 +31,22 @@
    "home": "Al Ahly",
    "away": "Sada Cruzeiro",
    "start": "2026-12-17T13:00:00-03:00",
+   "channel": "SporTV 2",
+   "platform": "tv"
+  },
+  {
+   "league": "Superliga Masculina",
+   "home": "Sesi Bauru",
+   "away": "Suzano",
+   "start": "2026-12-17T18:30:00-03:00",
+   "channel": "ge tv (YouTube)",
+   "platform": "youtube"
+  },
+  {
+   "league": "Superliga Masculina",
+   "home": "Norde",
+   "away": "Praia Clube",
+   "start": "2026-12-17T18:30:00-03:00",
    "channel": "SporTV 2",
    "platform": "tv"
   }

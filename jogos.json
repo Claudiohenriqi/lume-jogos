@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T08:05:21-03:00",
+ "updatedAt": "2026-12-17T17:10:00-03:00",
  "games": [
   {
    "league": "Mundial de Clubes Masculino",
@@ -10,27 +10,11 @@
    "platform": "tv"
   },
   {
-   "league": "CEV Champions League Feminina",
-   "home": "Eczacıbaşı",
-   "away": "Scandicci",
-   "start": "2026-12-17T14:00:00-03:00",
-   "channel": "EuroVolleyTV",
-   "platform": "tv"
-  },
-  {
    "league": "Mundial de Clubes Masculino",
    "home": "Perugia",
    "away": "Jakarta Bhayangkara Presisi",
    "start": "2026-12-17T16:30:00-03:00",
    "channel": "VBTV (Volleyball World)",
-   "platform": "tv"
-  },
-  {
-   "league": "CEV Champions League Feminina",
-   "home": "Vero Volley Milano",
-   "away": "Fenerbahçe",
-   "start": "2026-12-17T16:30:00-03:00",
-   "channel": "EuroVolleyTV",
    "platform": "tv"
   },
   {

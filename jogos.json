@@ -1,43 +1,35 @@
 {
- "updatedAt": "2026-12-17T17:10:00-03:00",
+ "updatedAt": "2026-12-18T08:10:00-03:00",
  "games": [
   {
-   "league": "Mundial de Clubes Masculino",
-   "home": "Al Ahly",
-   "away": "Sada Cruzeiro",
-   "start": "2026-12-17T13:00:00-03:00",
+   "league": "Superliga Feminina",
+   "home": "Brasília",
+   "away": "Sesi Bauru",
+   "start": "2026-12-18T21:00:00-03:00",
    "channel": "SporTV 2",
    "platform": "tv"
   },
   {
    "league": "Mundial de Clubes Masculino",
    "home": "Perugia",
-   "away": "Jakarta Bhayangkara Presisi",
-   "start": "2026-12-17T16:30:00-03:00",
-   "channel": "VBTV (Volleyball World)",
-   "platform": "tv"
-  },
-  {
-   "league": "Superliga Masculina",
-   "home": "Sesi Bauru",
-   "away": "Suzano",
-   "start": "2026-12-17T18:30:00-03:00",
-   "channel": "ge tv (YouTube)",
-   "platform": "youtube"
-  },
-  {
-   "league": "Superliga Masculina",
-   "home": "Norde",
-   "away": "Praia Clube",
-   "start": "2026-12-17T18:30:00-03:00",
+   "away": "Foolad Sirjan",
+   "start": "2026-12-19T14:30:00-03:00",
    "channel": "SporTV 2",
    "platform": "tv"
   },
   {
    "league": "Superliga Feminina",
-   "home": "Brasília",
-   "away": "Sesi Bauru",
-   "start": "2026-12-18T21:00:00-03:00",
+   "home": "Brusque",
+   "away": "Sesc Flamengo",
+   "start": "2026-12-19T18:30:00-03:00",
+   "channel": "ge tv (YouTube)",
+   "platform": "youtube"
+  },
+  {
+   "league": "Superliga Feminina",
+   "home": "Paulistano Barueri",
+   "away": "Osasco",
+   "start": "2026-12-19T21:00:00-03:00",
    "channel": "SporTV 2",
    "platform": "tv"
   }

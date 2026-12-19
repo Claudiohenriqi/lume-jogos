@@ -1,14 +1,6 @@
 {
- "updatedAt": "2026-12-18T17:04:53-03:00",
+ "updatedAt": "2026-12-19T08:10:00-03:00",
  "games": [
-  {
-   "league": "Superliga Feminina",
-   "home": "Brasília",
-   "away": "Sesi Bauru",
-   "start": "2026-12-18T21:00:00-03:00",
-   "channel": "SporTV 2",
-   "platform": "tv"
-  },
   {
    "league": "Mundial de Clubes Masculino",
    "home": "Perugia",

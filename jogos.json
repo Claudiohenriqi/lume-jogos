@@ -1,29 +1,21 @@
 {
- "updatedAt": "2026-12-19T17:06:00-03:00",
+ "updatedAt": "2026-12-22T08:10:00-03:00",
  "games": [
-  {
-   "league": "Mundial de Clubes Masculino",
-   "home": "Perugia",
-   "away": "Foolad Sirjan",
-   "start": "2026-12-19T14:30:00-03:00",
-   "channel": "SporTV 2",
-   "platform": "tv"
-  },
   {
    "league": "Superliga Feminina",
    "home": "Brusque",
-   "away": "Sesc Flamengo",
-   "start": "2026-12-19T18:30:00-03:00",
-   "channel": "ge tv (YouTube)",
-   "platform": "youtube"
-  },
-  {
-   "league": "Superliga Feminina",
-   "home": "Paulistano Barueri",
-   "away": "Osasco",
-   "start": "2026-12-19T21:00:00-03:00",
+   "away": "Sesi Bauru",
+   "start": "2026-12-22T18:30:00-03:00",
    "channel": "SporTV 2",
    "platform": "tv"
+  },
+  {
+   "league": "Superliga Masculina",
+   "home": "Guarulhos",
+   "away": "Sesi Bauru",
+   "start": "2026-12-23T18:30:00-03:00",
+   "channel": "ge tv (YouTube)",
+   "platform": "youtube"
   }
  ]
 }

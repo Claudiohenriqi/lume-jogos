@@ -1,19 +1,11 @@
 {
- "updatedAt": "2026-12-23T08:10:00-03:00",
+ "updatedAt": "2026-12-23T17:10:00-03:00",
  "games": [
   {
    "league": "Copa Itália Feminina",
    "home": "Chieri",
    "away": "Novara",
    "start": "2026-12-23T16:00:00-03:00",
-   "channel": "YouTube Lega Volley Femminile",
-   "platform": "youtube"
-  },
-  {
-   "league": "Copa Itália Feminina",
-   "home": "Prosecco Conegliano",
-   "away": "Omag Consolini",
-   "start": "2026-12-23T16:30:00-03:00",
    "channel": "YouTube Lega Volley Femminile",
    "platform": "youtube"
   },

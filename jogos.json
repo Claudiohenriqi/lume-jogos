@@ -1,4 +1,13 @@
 {
- "updatedAt": "2026-12-24T17:05:07-03:00",
- "games": []
+ "updatedAt": "2026-12-25T08:05:16-03:00",
+ "games": [
+  {
+   "league": "SuperLega",
+   "home": "Lube Civitanova",
+   "away": "Verona",
+   "start": "2026-12-26T14:30:00-03:00",
+   "channel": "Rai Sport",
+   "platform": "tv"
+  }
+ ]
 }

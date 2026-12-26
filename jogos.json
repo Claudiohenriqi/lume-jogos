@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T08:20:00-03:00",
+ "updatedAt": "2026-12-26T17:10:00-03:00",
  "games": [
   {
-   "league": "Liga Japonesa Feminina (SV.LEAGUE)",
-   "home": "Toray Arrows Shiga",
-   "away": "Denso Airybees",
-   "start": "2026-12-26T01:05:00-03:00",
-   "channel": "VBTV",
+   "league": "Serie A1 Femminile",
+   "home": "Prosecco Conegliano",
+   "away": "Talmassons",
+   "start": "2026-12-26T13:00:00-03:00",
+   "channel": "DAZN",
    "platform": "tv"
   },
   {
@@ -22,7 +22,7 @@
    "home": "Novara",
    "away": "Vero Volley Milano",
    "start": "2026-12-26T14:00:00-03:00",
-   "channel": "VBTV",
+   "channel": "DAZN / VBTV",
    "platform": "tv"
   },
   {
@@ -30,7 +30,7 @@
    "home": "Lube Civitanova",
    "away": "Verona",
    "start": "2026-12-26T14:30:00-03:00",
-   "channel": "Rai Sport",
+   "channel": "Rai Sport / VBTV",
    "platform": "tv"
   },
   {
@@ -38,15 +38,7 @@
    "home": "Piacenza",
    "away": "Trentino",
    "start": "2026-12-26T15:00:00-03:00",
-   "channel": "VBTV",
-   "platform": "tv"
-  },
-  {
-   "league": "Liga Japonesa Feminina (SV.LEAGUE)",
-   "home": "Toray Arrows Shiga",
-   "away": "Denso Airybees",
-   "start": "2026-12-27T01:05:00-03:00",
-   "channel": "VBTV",
+   "channel": "DAZN / VBTV",
    "platform": "tv"
   },
   {
@@ -54,7 +46,7 @@
    "home": "Firenze",
    "away": "Scandicci",
    "start": "2026-12-27T11:30:00-03:00",
-   "channel": "VBTV",
+   "channel": "DAZN / VBTV",
    "platform": "tv"
   }
  ]

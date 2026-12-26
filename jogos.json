@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-25T17:10:00-03:00",
+ "updatedAt": "2026-12-26T08:20:00-03:00",
  "games": [
   {
-   "league": "SuperLega",
-   "home": "Lube Civitanova",
-   "away": "Verona",
-   "start": "2026-12-26T14:30:00-03:00",
-   "channel": "Rai Sport",
+   "league": "Liga Japonesa Feminina (SV.LEAGUE)",
+   "home": "Toray Arrows Shiga",
+   "away": "Denso Airybees",
+   "start": "2026-12-26T01:05:00-03:00",
+   "channel": "VBTV",
    "platform": "tv"
   },
   {
@@ -22,6 +22,38 @@
    "home": "Novara",
    "away": "Vero Volley Milano",
    "start": "2026-12-26T14:00:00-03:00",
+   "channel": "VBTV",
+   "platform": "tv"
+  },
+  {
+   "league": "SuperLega",
+   "home": "Lube Civitanova",
+   "away": "Verona",
+   "start": "2026-12-26T14:30:00-03:00",
+   "channel": "Rai Sport",
+   "platform": "tv"
+  },
+  {
+   "league": "SuperLega",
+   "home": "Piacenza",
+   "away": "Trentino",
+   "start": "2026-12-26T15:00:00-03:00",
+   "channel": "VBTV",
+   "platform": "tv"
+  },
+  {
+   "league": "Liga Japonesa Feminina (SV.LEAGUE)",
+   "home": "Toray Arrows Shiga",
+   "away": "Denso Airybees",
+   "start": "2026-12-27T01:05:00-03:00",
+   "channel": "VBTV",
+   "platform": "tv"
+  },
+  {
+   "league": "Serie A1 Femminile",
+   "home": "Firenze",
+   "away": "Scandicci",
+   "start": "2026-12-27T11:30:00-03:00",
    "channel": "VBTV",
    "platform": "tv"
   }

@@ -1,52 +1,12 @@
 {
- "updatedAt": "2026-12-26T17:10:00-03:00",
+ "updatedAt": "2026-12-27T08:15:00-03:00",
  "games": [
-  {
-   "league": "Serie A1 Femminile",
-   "home": "Prosecco Conegliano",
-   "away": "Talmassons",
-   "start": "2026-12-26T13:00:00-03:00",
-   "channel": "DAZN",
-   "platform": "tv"
-  },
-  {
-   "league": "SuperLega",
-   "home": "Cisterna",
-   "away": "Perugia",
-   "start": "2026-12-26T14:00:00-03:00",
-   "channel": "VBTV",
-   "platform": "tv"
-  },
-  {
-   "league": "Serie A1 Femminile",
-   "home": "Novara",
-   "away": "Vero Volley Milano",
-   "start": "2026-12-26T14:00:00-03:00",
-   "channel": "DAZN / VBTV",
-   "platform": "tv"
-  },
-  {
-   "league": "SuperLega",
-   "home": "Lube Civitanova",
-   "away": "Verona",
-   "start": "2026-12-26T14:30:00-03:00",
-   "channel": "Rai Sport / VBTV",
-   "platform": "tv"
-  },
-  {
-   "league": "SuperLega",
-   "home": "Piacenza",
-   "away": "Trentino",
-   "start": "2026-12-26T15:00:00-03:00",
-   "channel": "DAZN / VBTV",
-   "platform": "tv"
-  },
   {
    "league": "Serie A1 Femminile",
    "home": "Firenze",
    "away": "Scandicci",
    "start": "2026-12-27T11:30:00-03:00",
-   "channel": "DAZN / VBTV",
+   "channel": "Rai Sport / DAZN",
    "platform": "tv"
   }
  ]

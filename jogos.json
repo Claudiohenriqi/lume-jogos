@@ -1,13 +1,4 @@
 {
- "updatedAt": "2026-12-27T17:10:00-03:00",
- "games": [
-  {
-   "league": "Serie A1 Femminile",
-   "home": "Firenze",
-   "away": "Scandicci",
-   "start": "2026-12-27T11:30:00-03:00",
-   "channel": "Rai Sport / DAZN",
-   "platform": "tv"
-  }
- ]
+ "updatedAt": "2026-12-28T08:05:41-03:00",
+ "games": []
 }

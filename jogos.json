@@ -1,4 +1,29 @@
 {
-  "updatedAt": "2026-12-31T17:05:20-03:00",
-  "games": []
+  "updatedAt": "2027-01-01T08:10:00-03:00",
+  "games": [
+    {
+      "league": "SV.LEAGUE Feminina",
+      "home": "Denso Airybees",
+      "away": "Gunma Green Wings",
+      "start": "2027-01-02T02:05:00-03:00",
+      "channel": "VBTV",
+      "platform": "tv"
+    },
+    {
+      "league": "SV.LEAGUE Masculina",
+      "home": "Toray Arrows",
+      "away": "Suntory Sunbirds",
+      "start": "2027-01-02T03:05:00-03:00",
+      "channel": "VBTV",
+      "platform": "tv"
+    },
+    {
+      "league": "SV.LEAGUE Masculina",
+      "home": "Osaka Bluteon",
+      "away": "Hokkaido Yellow Stars",
+      "start": "2027-01-02T05:05:00-03:00",
+      "channel": "VBTV",
+      "platform": "tv"
+    }
+  ]
 }

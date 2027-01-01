@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:10:00-03:00",
+  "updatedAt": "2027-01-01T17:10:00-03:00",
   "games": [
     {
       "league": "SV.LEAGUE Feminina",
@@ -22,6 +22,14 @@
       "home": "Osaka Bluteon",
       "away": "Hokkaido Yellow Stars",
       "start": "2027-01-02T05:05:00-03:00",
+      "channel": "VBTV",
+      "platform": "tv"
+    },
+    {
+      "league": "SuperLega",
+      "home": "Perugia",
+      "away": "Allianz Milano",
+      "start": "2027-01-02T16:30:00-03:00",
       "channel": "VBTV",
       "platform": "tv"
     }
